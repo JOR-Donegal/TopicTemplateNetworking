@@ -1,5 +1,3 @@
-# MKTemplate
-Template for new teaching notes
+# MKTemplate for networking topics
 
-1. Edit mkdocs to name the project and add a URL
-2. 
+Template for new teaching notes
