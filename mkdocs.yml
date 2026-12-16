@@ -1,4 +1,4 @@
-site_name: Topic Template
+site_name: Network Topic
 site_url: https://example.com
 theme:
   name: material
@@ -15,8 +15,8 @@ theme:
   palette:
       # Light Mode
     - scheme: default
-      primary: green
-      accent: red
+      primary: Purple
+      accent: Red
 
 markdown_extensions:
   - pymdownx.highlight:
@@ -39,4 +39,4 @@ extra:
     - icon: fontawesome/brands/github
       link: https://jor-donegal.github.io/johnoraw.education/
 
-copyright: Copyright © 2025, John O'Raw
+copyright: Copyright © 2027, John O'Raw
